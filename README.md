@@ -16,9 +16,6 @@
   <a href="https://irisie24.github.io">
     <img src="https://img.shields.io/badge/Portfolio-a7c957?style=for-the-badge&logo=githubpages&logoColor=1f2419" alt="Portfolio" />
   </a>
-  <a href="https://kraftovity.com">
-    <img src="https://img.shields.io/badge/Art-Kraftovity-dabfff?style=for-the-badge&labelColor=f2e8cf" alt="Kraftovity" />
-  </a>
 </p>
 
 <p align="center">
@@ -171,29 +168,13 @@ I'm passionate about leveraging electronics and low-level embedded software to a
 
 | | |
 | :--- | :--- |
-| **Digital Illustrator** | Creating visual art & illustrations at [Kraftovity](https://kraftovity.com) |
+| **Digital Illustrator** | Creating visual art & illustrations at **Kraftovity** |
 | **MUN Delegate** | Participated as a delegate in **KIITMUN** (2023–2025) |
 | **Languages** | English · Hindi · Bengali |
 | **Location** | Kolkata, India |
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
-</p>
-
-## GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=irisie24&show_icons=true&bg_color=191822&title_color=a7c957&icon_color=dabfff&text_color=f2e8cf&border_color=6a994e&ring_color=dabfff&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=irisie24&show_icons=true&bg_color=f2e8cf&title_color=6a994e&icon_color=907ad6&text_color=2b2d26&border_color=a7c957&ring_color=907ad6&border_radius=12" />
-    <img src="https://github-readme-stats.vercel.app/api?username=irisie24&show_icons=true&bg_color=f2e8cf&title_color=6a994e&icon_color=907ad6&text_color=2b2d26&border_color=a7c957&ring_color=907ad6&border_radius=12" height="165" alt="irisie24 GitHub Stats" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=irisie24&layout=compact&bg_color=191822&title_color=a7c957&text_color=f2e8cf&border_color=907ad6&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=irisie24&layout=compact&bg_color=f2e8cf&title_color=6a994e&text_color=2b2d26&border_color=907ad6&border_radius=12" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irisie24&layout=compact&bg_color=f2e8cf&title_color=6a994e&text_color=2b2d26&border_color=907ad6&border_radius=12" height="165" alt="irisie24 Top Languages" />
-  </picture>
 </p>
 
 <p align="center">
