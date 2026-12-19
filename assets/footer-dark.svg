@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 96" width="850" height="96" role="img" aria-label="Building at the intersection of electronics, embedded firmware and mission-critical IoT">
+  <defs>
+    <linearGradient id="fBorderDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a7c957" />
+      <stop offset="35%" stop-color="#6a994e" />
+      <stop offset="70%" stop-color="#907ad6" />
+      <stop offset="100%" stop-color="#dabfff" />
+    </linearGradient>
+    <linearGradient id="waveGradDark1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6a994e" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#a7c957" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#907ad6" stop-opacity="0.34" />
+    </linearGradient>
+    <linearGradient id="waveGradDark2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a7c957" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#dabfff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#907ad6" stop-opacity="0.32" />
+    </linearGradient>
+    <clipPath id="footerClipDark">
+      <rect x="2" y="2" width="846" height="92" rx="16" />
+    </clipPath>
+    <style>
+      .f-main {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 600;
+        fill: #f2e8cf;
+      }
+      .f-sub {
+        font-family: 'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.8px;
+        fill: #dabfff;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerClipDark)">
+    <rect x="2" y="2" width="846" height="92" rx="16" fill="#191822" />
+    <!-- Subtle Telecommunications Signal Waves -->
+    <path d="M0,72 Q106,56 212,72 T425,72 T638,72 T850,72 L850,96 L0,96 Z" fill="url(#waveGradDark1)" />
+    <path d="M0,80 Q142,64 284,80 T568,80 T850,80 L850,96 L0,96 Z" fill="url(#waveGradDark2)" />
+    <path d="M0,72 Q106,56 212,72 T425,72 T638,72 T850,72" fill="none" stroke="#a7c957" stroke-width="1.2" opacity="0.4" />
+    <path d="M0,80 Q142,64 284,80 T568,80 T850,80" fill="none" stroke="#dabfff" stroke-width="1.2" opacity="0.38" />
+
+    <text x="425" y="34" text-anchor="middle" class="f-main">Building at the intersection of electronics, embedded firmware &amp; mission-critical IoT</text>
+    <text x="425" y="54" text-anchor="middle" class="f-sub">Always open to research &amp; engineering collaborations · @irisie24</text>
+  </g>
+
+  <rect x="2" y="2" width="846" height="92" rx="16" fill="none" stroke="url(#fBorderDark)" stroke-width="1.6" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 20" width="850" height="20" role="presentation">
+  <defs>
+    <linearGradient id="divLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6a994e" stop-opacity="0.12" />
+      <stop offset="55%" stop-color="#6a994e" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#a7c957" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="divRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dabfff" stop-opacity="1" />
+      <stop offset="45%" stop-color="#907ad6" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#907ad6" stop-opacity="0.12" />
+    </linearGradient>
+  </defs>
+
+  <line x1="28" y1="10" x2="390" y2="10" stroke="url(#divLeft)" stroke-width="2" stroke-linecap="round" />
+  <line x1="460" y1="10" x2="822" y2="10" stroke="url(#divRight)" stroke-width="2" stroke-linecap="round" />
+
+  <circle cx="397" cy="10" r="2" fill="#a7c957" />
+  <polygon points="408,6 412,10 408,14 404,10" fill="#6a994e" />
+  <polygon points="425,4 431,10 425,16 419,10" fill="#f2e8cf" stroke="#907ad6" stroke-width="1.8" />
+  <polygon points="442,6 446,10 442,14 438,10" fill="#907ad6" />
+  <circle cx="453" cy="10" r="2" fill="#dabfff" />
+</svg>

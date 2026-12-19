@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 230" width="850" height="230" role="img" aria-label="Aditi Roy — Electronics and Telecommunications Undergraduate, IoT and Embedded Systems">
+  <defs>
+    <linearGradient id="topGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6a994e" />
+      <stop offset="35%" stop-color="#a7c957" />
+      <stop offset="70%" stop-color="#dabfff" />
+      <stop offset="100%" stop-color="#907ad6" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6a994e" />
+      <stop offset="38%" stop-color="#a7c957" />
+      <stop offset="72%" stop-color="#dabfff" />
+      <stop offset="100%" stop-color="#907ad6" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6a994e" />
+      <stop offset="50%" stop-color="#a7c957" />
+      <stop offset="100%" stop-color="#907ad6" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="846" height="226" rx="18" />
+    </clipPath>
+    <style>
+      .eyebrow {
+        font-family: 'Consolas', 'SFMono-Regular', Menlo, Monaco, monospace;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 2.8px;
+        fill: #6a994e;
+      }
+      .title {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 44px;
+        font-weight: 700;
+        fill: #23291f;
+        letter-spacing: 0.4px;
+      }
+      .subtitle {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 15.5px;
+        font-weight: 500;
+        fill: #4a4458;
+      }
+      .pill-text-light {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #f2e8cf;
+      }
+      .pill-text-dark {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #2e2445;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .pulse-a { animation: pulse 3.2s ease-in-out infinite; }
+      .pulse-b { animation: pulse 4.0s ease-in-out 1.1s infinite; }
+      .pulse-c { animation: pulse 3.6s ease-in-out 0.6s infinite; }
+    </style>
+  </defs>
+
+  <!-- Base Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="846" height="226" rx="18" fill="#f2e8cf" />
+    <rect x="2" y="2" width="846" height="6" fill="url(#topGrad)" />
+
+    <!-- Left Botanical & Circuit Motif (strictly x < 165) -->
+    <g opacity="0.26">
+      <path d="M-10,210 C35,155 75,118 140,98 C100,145 78,195 35,235 Z" fill="#dabfff" />
+      <path d="M-15,150 C35,115 72,82 118,32 C98,92 66,142 8,185 Z" fill="#a7c957" />
+      <path d="M18,235 C55,188 102,162 155,148 C122,188 94,218 58,238 Z" fill="#907ad6" opacity="0.55" />
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18,52 L68,52 L88,72 L138,72" stroke="#6a994e" stroke-width="1.6" opacity="0.38" />
+      <path d="M18,96 L56,96 L74,114 L124,114" stroke="#907ad6" stroke-width="1.5" opacity="0.35" />
+      <path d="M24,186 L74,186 L94,166 L142,166" stroke="#6a994e" stroke-width="1.6" opacity="0.36" />
+      <path d="M46,52 L46,28 L98,28" stroke="#a7c957" stroke-width="1.4" opacity="0.45" />
+      <circle cx="142" cy="72" r="4" fill="#f2e8cf" stroke="#6a994e" stroke-width="1.8" opacity="0.65" />
+      <circle cx="128" cy="114" r="3.5" fill="#f2e8cf" stroke="#907ad6" stroke-width="1.8" opacity="0.6" />
+      <circle cx="146" cy="166" r="4" fill="#f2e8cf" stroke="#6a994e" stroke-width="1.8" opacity="0.65" />
+      <circle cx="102" cy="28" r="3" fill="#a7c957" opacity="0.65" />
+      <circle class="pulse-a" cx="142" cy="72" r="2.2" fill="#a7c957" />
+      <circle class="pulse-b" cx="146" cy="166" r="2.2" fill="#907ad6" />
+    </g>
+
+    <!-- Right Botanical & Circuit Motif (strictly x > 685) -->
+    <g opacity="0.26">
+      <path d="M860,30 C810,72 775,112 712,135 C754,88 776,42 820,-5 Z" fill="#dabfff" />
+      <path d="M865,110 C818,136 778,166 732,218 C754,160 784,116 842,78 Z" fill="#a7c957" />
+      <path d="M830,-5 C794,45 748,72 698,86 C730,48 758,18 794,-8 Z" fill="#907ad6" opacity="0.55" />
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M832,64 L780,64 L760,84 L710,84" stroke="#907ad6" stroke-width="1.6" opacity="0.38" />
+      <path d="M832,124 L784,124 L764,144 L716,144" stroke="#6a994e" stroke-width="1.5" opacity="0.35" />
+      <path d="M824,188 L774,188 L756,170 L706,170" stroke="#907ad6" stroke-width="1.6" opacity="0.36" />
+      <path d="M798,188 L798,210 L748,210" stroke="#a7c957" stroke-width="1.4" opacity="0.45" />
+      <circle cx="706" cy="84" r="4" fill="#f2e8cf" stroke="#907ad6" stroke-width="1.8" opacity="0.65" />
+      <circle cx="712" cy="144" r="3.5" fill="#f2e8cf" stroke="#6a994e" stroke-width="1.8" opacity="0.6" />
+      <circle cx="702" cy="170" r="4" fill="#f2e8cf" stroke="#907ad6" stroke-width="1.8" opacity="0.65" />
+      <circle cx="744" cy="210" r="3" fill="#6a994e" opacity="0.65" />
+      <circle class="pulse-c" cx="706" cy="84" r="2.2" fill="#907ad6" />
+    </g>
+
+    <!-- Center Typography -->
+    <text x="425" y="58" text-anchor="middle" class="eyebrow">EMBEDDED SYSTEMS · IOT · FIRMWARE</text>
+    <text x="425" y="112" text-anchor="middle" class="title">Aditi Roy</text>
+    <rect x="377" y="125" width="96" height="3" rx="1.5" fill="url(#lineGrad)" />
+    <text x="425" y="155" text-anchor="middle" class="subtitle">Electronics &amp; Telecommunications Undergraduate · KIIT-DU '27</text>
+
+    <!-- Bottom Pill Strip -->
+    <rect x="204" y="176" width="196" height="28" rx="14" fill="#6a994e" />
+    <text x="302" y="194" text-anchor="middle" class="pill-text-light">Mission-Critical Systems</text>
+
+    <rect x="414" y="176" width="126" height="28" rx="14" fill="#907ad6" />
+    <text x="477" y="194" text-anchor="middle" class="pill-text-light">Kolkata, India</text>
+
+    <rect x="554" y="176" width="92" height="28" rx="14" fill="#dabfff" />
+    <text x="600" y="194" text-anchor="middle" class="pill-text-dark">she / her</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="2" y="2" width="846" height="226" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="2" />
+</svg>
